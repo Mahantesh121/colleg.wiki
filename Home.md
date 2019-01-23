@@ -1,1 +1,5 @@
-Welcome to the colleg wiki!
+KLE TECH
+
+A|B|C
+-|-|-
+D|E|F
