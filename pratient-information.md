@@ -1,6 +1,6 @@
 
 /KLE TECHNOLOGICAL UNIVERSITY
 
-// A|B|C
+ A|B|C
 -|-|-
 H|D|E
